@@ -4,10 +4,21 @@ A Python-based electronics calculator developed as a learning project while stud
 
 ## Features
 
-- Voltage Divider Calculator
-- LED Current Calculator
-- RC Cutoff Frequency Calculator
-- Op Amp Gain Calculator
+1. Voltage divider
+2. LED current
+3. RC cutoff frequency
+4. Op amp gain
+5. Capacitative reactance
+6. Inductive reactance
+7. LC resonance
+8. Nearest E12 series resistance
+9. Resistor band colours decoder
+10. Resistor band colours encoder
+11. Voltage Ratio to dB
+12. dB to Voltage Ratio
+13. Power Ratio to dB
+14. dB to Power Ratio
+15. Number Prefix Converter
 
 ## Example
 
@@ -29,9 +40,6 @@ Vout = 5.00 V
 
 ## Future Features
 
-- Thevenin Voltage
-- Thevenin Resistance
-- E12 Resistor Finder
 - File Saving
 - Graphs using Matplotlib
 - GUI using Tkinter
